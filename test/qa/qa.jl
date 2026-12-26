@@ -3,8 +3,7 @@ using JET
 
 # ExplicitImports only sees an extension module once its trigger packages are loaded
 # (`Base.get_extension` returns `nothing` otherwise), so load every weakdep here to put
-# the extensions under QA. The `SemiseparableMatrices` weakdep has no `[extensions]`
-# entry, so there is no extension module for it to scan.
+# the extensions under QA.
 using BandedMatrices, BlockBandedMatrices, FastAlmostBandedMatrices
 using SpecialMatrices, ToeplitzMatrices
 

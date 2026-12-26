@@ -111,7 +111,6 @@ SparseMatrixIdentification.jl integrates with several specialized matrix package
 - [FastAlmostBandedMatrices.jl](https://github.com/SciML/FastAlmostBandedMatrices.jl)
 - [ToeplitzMatrices.jl](https://github.com/JuliaMatrices/ToeplitzMatrices.jl)
 - [SpecialMatrices.jl](https://github.com/JuliaMatrices/SpecialMatrices.jl)
-- [SemiseparableMatrices.jl](https://github.com/JuliaMatrices/SemiseparableMatrices.jl)
 
 ## Documentation
 
