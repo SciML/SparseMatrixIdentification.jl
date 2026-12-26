@@ -376,13 +376,6 @@ export sparsestructure
 # The base module does NOT define fallback methods; instead sparsestructure
 # checks if methods exist before calling them.
 
-# Placeholder types for dispatch - extensions will add methods for these
-abstract type SpecialMatricesExtTrait end
-abstract type ToeplitzMatricesExtTrait end
-abstract type BandedMatricesExtTrait end
-abstract type BlockBandedMatricesExtTrait end
-abstract type FastAlmostBandedMatricesExtTrait end
-
 # Extension flags - set to true when extensions are loaded
 const _specialmatrices_loaded = Ref(false)
 const _toeplitzmatrices_loaded = Ref(false)
